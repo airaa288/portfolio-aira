@@ -1,0 +1,4 @@
+[build]
+  base    = "aira-galaxy-v5"
+  command = "npm install && npm run build"
+  publish = "dist"
